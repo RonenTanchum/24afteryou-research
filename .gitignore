@@ -1,0 +1,9 @@
+# Keep only the selected research preview in this repository.
+/*
+!/.gitignore
+!/README.md
+!/images/
+/images/*
+!/images/whitewater.jpg
+!/images/gesture.png
+!/images/four-strokes.png
