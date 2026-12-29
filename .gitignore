@@ -1,10 +1,26 @@
-# Keep only the selected research preview in this repository.
+# Only the public research selections belong in this companion.
 /*
 !/.gitignore
 !/README.md
+!/STUDIES.md
+!/check.py
+!/data/
+/data/*
+!/data/direction.csv
+!/data/reach.csv
+!/data/flower.csv
 !/images/
 /images/*
-!/images/whitewater.jpg
-!/images/gesture.png
-!/images/four-strokes.png
+!/images/bristles.png
+!/images/compression.png
+!/images/contact.jpg
+!/images/fifths.png
 !/images/flower.png
+!/images/four-strokes.png
+!/images/gesture.png
+!/images/look.png
+!/images/mix.png
+!/images/overlap-and-time.png
+!/images/stations.png
+!/images/whitewater.jpg
+!/images/width.png
