@@ -36,6 +36,7 @@ Set the nominal displacement called `pressure` to zero. The tapered model still 
 | [Pairwise preference learning](painter/preference.js) | Replay a sitting, swap sides or inspect why the model passed. |
 | [The Painter’s Protocol](PAINTER.md) | Trace intended gaps before painting and valued accidents after drying. |
 | [Scoring a physical pair](painter/score.py) | Test the [synthetic example](painter/example.json) where filling the last misses erases a reserve. |
+| [Where the brush returns](painter/reload.md) | Follow a corner and an arch to decide where a freshly loaded brush should touch down. |
 
 The preference experiment is new work for this companion. The robot in the studio has no access to these votes. The model sees three design variables. I still have to stand in front of the painting.
 
@@ -81,4 +82,4 @@ For the next painting I want to lay two tracings over one another. One records t
 
 ---
 
-Artwork and research by [Ronen Tanchum](https://github.com/RonenTanchum) · Plotter built and engineered by Kobi Markovitch · Supported by Matr Labs, NY
+Artwork, studio painting software and research by [Ronen Tanchum](https://github.com/RonenTanchum) · Plotter built and engineered by Kobi Markovitch · Supported by Matr Labs, NY

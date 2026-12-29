@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="484" viewBox="0 0 760 484" role="img" aria-labelledby="title desc">
+  <title id="title">Two brush reload studies in millimetres</title>
+  <desc id="desc">Above, the three loads of a bent stroke revisit both corners. Below, a forty millimetre Bézier arch followed by twenty straight millimetres. The first reload comes ten millimetres into the straight.</desc>
+  <rect width="760" height="484" fill="white"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#172e32" font-size="19">
+    <text x="26" y="36" font-family="Georgia, serif" font-size="26">I.   A return around each bend</text>
+    <text x="736" y="35" text-anchor="end" fill="#546463">mm</text>
+    <!-- 3 units per mm. The two darker portions are each 10 mm long. -->
+    <path d="M32 85 H167 V205 H272" fill="none" stroke="#559794" stroke-width="10"/>
+    <path d="M152 85 H167 V100 M167 190 V205 H182" fill="none" stroke="#0d4645" stroke-width="10"/>
+    <g font-size="17">
+      <text x="32" y="118">Start</text>
+      <text x="272" y="183" text-anchor="end">End</text>
+      <text x="206" y="97" fill="#0d4645">Twice</text>
+      <path d="M196 92 L173 86 M148 201 L114 201" fill="none" stroke="#54706e"/>
+      <text x="103" y="207" text-anchor="end" fill="#0d4645">Twice</text>
+    </g>
+    <!-- Intervals in source arc length, on the same scale. -->
+    <g stroke="#b9c8c7" stroke-width="1" stroke-dasharray="3 4">
+      <path d="M370 88 V210 M490 88 V210 M520 88 V210 M610 88 V210 M640 88 V210 M730 88 V210"/>
+    </g>
+    <g text-anchor="middle" font-size="17">
+      <text x="370" y="79">0</text><text x="490" y="79">40</text><text x="520" y="79">50</text>
+      <text x="610" y="79">80</text><text x="640" y="79">90</text><text x="730" y="79">120</text>
+    </g>
+    <g text-anchor="end" font-size="17">
+      <text x="350" y="118">1</text><text x="350" y="161">2</text><text x="350" y="204">3</text>
+    </g>
+    <path d="M370 112 H520 M490 155 H640 M610 198 H730" stroke="#559794" stroke-width="10"/>
+    <path d="M490 112 H520 M490 155 H520 M610 155 H640 M610 198 H640" stroke="#0d4645" stroke-width="10"/>
+    <path d="M26 240 H734" stroke="#ccd5cf"/>
+    <text x="26" y="281" font-family="Georgia, serif" font-size="26">II.   When is a reload due?</text>
+    <!-- 7 units per mm, positive y upwards. The dot is at (30,0). -->
+    <g fill="none">
+      <path d="M37 448 V308 H177 V448" stroke="#84938d" stroke-width="2" stroke-dasharray="6 5"/>
+      <path d="M37 448 H177" stroke="#3e579c" stroke-width="3" stroke-dasharray="2 5"/>
+      <path d="M37 448 C37 308 177 308 177 448 H317" stroke="#0d6762" stroke-width="5"/>
+      <path d="M247 448 V388" stroke="#a94027" stroke-width="1.5"/>
+    </g>
+    <circle cx="247" cy="448" r="7" fill="#a94027"/>
+    <text x="247" y="376" text-anchor="middle" fill="#a94027" font-size="18">Reload</text>
+    <g fill="none" stroke-width="3">
+      <path d="M374 326 H415" stroke="#84938d" stroke-dasharray="6 5"/>
+      <path d="M374 364 H415" stroke="#3e579c" stroke-dasharray="2 5"/>
+      <path d="M374 402 H415" stroke="#0d6762" stroke-width="5"/>
+    </g>
+    <circle cx="395" cy="442" r="7" fill="#a94027"/>
+    <text x="432" y="332">Control polygon</text><text x="732" y="332" text-anchor="end">60</text>
+    <text x="432" y="370">Chord</text><text x="732" y="370" text-anchor="end">20</text>
+    <text x="432" y="408">Arch alone</text><text x="732" y="408" text-anchor="end">40</text>
+    <text x="432" y="448" fill="#a94027">Arch + 10 straight</text><text x="732" y="448" text-anchor="end" fill="#a94027">50</text>
+  </g>
+</svg>

@@ -36,3 +36,7 @@
 !/painter/score.py
 !/painter/test_score.py
 !/painter/record.md
+!/painter/reload.py
+!/painter/test_reload.py
+!/painter/reload.md
+!/images/reload.svg
