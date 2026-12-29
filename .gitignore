@@ -24,3 +24,15 @@
 !/images/stations.png
 !/images/whitewater.jpg
 !/images/width.png
+!/images/which-mark.png
+!/PAINTER.md
+!/painter/
+/painter/*
+!/painter/index.html
+!/painter/brush.js
+!/painter/preference.js
+!/painter/study.test.cjs
+!/painter/example.json
+!/painter/score.py
+!/painter/test_score.py
+!/painter/record.md

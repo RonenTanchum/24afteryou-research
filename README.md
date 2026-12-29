@@ -6,17 +6,38 @@
 
 *Studio photograph · 24 December 2026 · Acrylic on paper*
 
-[Read **The white between two leaves** on Substack](https://ronentanchum.substack.com/p/the-white-between-two-leaves) · [Open the illustrated studies](STUDIES.md) · [Check the numbers](#three-small-tables)
+[Read **The white between two leaves** on Substack](https://ronentanchum.substack.com/p/the-white-between-two-leaves) · [Open the illustrated studies](STUDIES.md) · [The Painter’s Protocol](PAINTER.md) · [Check the numbers](#three-small-tables)
 
 In [*After You*](https://afteryou.ronentanchum.art/), moving a finger through a landscape can change where a plant grows. For *Duration*, my robotic painting installation, I stop the growth and take the image apart. Now each mark has to wait its turn for the same brush.
 
 On screen I know where a line ends. On the way up from the surface, a few hairs can still be dragging paint. Give them another millimetre and look what happens to the white.
 
-<img src="images/look.png" width="540" alt="At left a ribbon of white separates two green shapes. At right a green bridge joins them through the middle.">
+<img src="images/which-mark.png" width="720" alt="Two simulated green brush studies, one with a white opening and one joined through the middle.">
 
-How many leaves do you see on each side?
+*Two marks drawn by the [public brush example](painter/brush.js). How many forms do you see on each side? [Compare the same question as a flat drawing.](images/look.png)*
 
 I can teach a plotter to go back and fill a gap. **How do I teach it which gaps to keep?**
+
+## Where would you lift?
+
+[Download the study](https://github.com/RonenTanchum/24afteryou-research/archive/refs/heads/main.zip), unzip it and open **painter/index.html**. No installation or account needed. Choose between eight pairs of simulated brush marks. A small model learns from your choices and selects the comparisons it finds hardest. On the ninth pair it commits to an answer before you do. You can both decline to choose.
+
+The experiment begins with two pieces of the V8 studio software. One finds where a swept brush enters and leaves a region. The other models the width and broken edge of a mark. Here’s a line I keep coming back to.
+
+~~~js
+const contactRadius=tapered?radius*(.22+.78*Math.sqrt(Math.max(0,pressure)/7)):radius;
+~~~
+
+Set the nominal displacement called `pressure` to zero. The tapered model still leaves 22% of the radius. Look at the instant the hairs leave the surface. How much of that last millimetre would you trust?
+
+| Inside the study | What you can try |
+| --- | --- |
+| [Brush geometry and transfer](painter/brush.js) | Change the virtual paint load. The same geometric opening can read differently. |
+| [Pairwise preference learning](painter/preference.js) | Replay a sitting, swap sides or inspect why the model passed. |
+| [The Painter’s Protocol](PAINTER.md) | Trace intended gaps before painting and valued accidents after drying. |
+| [Scoring a physical pair](painter/score.py) | Test the [synthetic example](painter/example.json) where filling the last misses erases a reserve. |
+
+The preference experiment is new work for this companion. The robot in the studio has no access to these votes. The model sees three design variables. I still have to stand in front of the painting.
 
 ## A flower takes time
 
@@ -46,9 +67,9 @@ Run `python3 check.py` from this directory. It reads three local CSV files with 
 - [Reach](data/reach.csv) · Change the assumed width and compare nine placements of the sampling grid.
 - [Gesture](data/direction.csv) · Set aside the two colours I only allowed to ease off. See what happens to the story the graph tells.
 
-The tables let you check the arithmetic for one simulation. The artwork generator, controller, motion files and studio archive stay private.
+The tables let you check the arithmetic for one simulation. The complete application, controller, motion files and studio archive stay private.
 
-## Where would you lift?
+## Four strokes in the air
 
 <img src="images/four-strokes.png" width="520" alt="Four unlabelled paths. Two shallow arcs above two narrow returning shapes.">
 
