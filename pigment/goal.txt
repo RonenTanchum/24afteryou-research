@@ -1,0 +1,1 @@
+Paint both dark arcs and keep the white opening between them.

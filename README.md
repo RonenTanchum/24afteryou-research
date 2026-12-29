@@ -18,6 +18,14 @@ On screen I know where a line ends. On the way up from the surface, a few hairs 
 
 I can teach a plotter to go back and fill a gap. **How do I teach it which gaps to keep?**
 
+## What stays white?
+
+| Two movements with infinite pigment | The same movements with finite pigment |
+| --- | --- |
+| ![Two complete arcs in a simulated painting.](pigment/fixed-infinite.png) | ![Two short black marks fade into the sheet.](pigment/fixed-finite.png) |
+
+Both times the simulated arm reached the end of the movement. Where did the paint stop? [Read the fixed-command experiment](pigment/FIXED.md) · [Follow the RoboPaintBench pilot](pigment/)
+
 ## Where would you lift?
 
 [Download the study](https://github.com/RonenTanchum/24afteryou-research/archive/refs/heads/main.zip), unzip it and open **painter/index.html**. No installation or account needed. Choose between eight pairs of simulated brush marks. A small model learns from your choices and selects the comparisons it finds hardest. On the ninth pair it commits to an answer before you do. You can both decline to choose.
