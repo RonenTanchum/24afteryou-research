@@ -2,32 +2,32 @@
 
 **When should a painting robot leave a gap?**
 
-In *After You*, an encounter can change where a flower grows. *24AfterYou* takes one still composition from that generative landscape. A robotic plotter rebuilds it in acrylic, one colour at a time. Between passes, a 6 mm brush travels from paper to water, across a wipe pad and back to the palette.
+The last part of a 40 mm stroke of warm ivory looked dry to me. I asked for a little more brush compression. I preferred the next stroke. I still can’t tell you why. The two marks sat on different strips of paper, and I didn’t measure how much acrylic the brush carried into either one.
 
-![A brush mounted on the plotting carriage above bright bands of acrylic, with the palette behind the rail](images/whitewater.jpg)
+![The plotting carriage above a painted sheet, with the palette beyond the rail](images/whitewater.jpg)
 
-*Whitewater Bloom Gorge · Acrylic on paper · 70 × 100 cm · Studio photograph*
+*Whitewater Bloom Gorge · Acrylic on paper · Studio view from an earlier study*
 
-## A pale line between two strokes
+In [*After You*](https://afteryou.ronentanchum.art/), a touch can change where a plant grows. In *Duration*, the robotic painting installation, a brush has to make that landscape one colour at a time. I use **24AfterYou** to study what happens in between.
 
-The brush may be running dry. The paper may have shifted. Or that sliver of white may be the only thing separating two leaves.
+## How long does it take to paint a flower?
 
-**Repair after painting.** On *Waterfall Pools*, a photograph helped locate pale passages. We traced them back to the original drawing and selected short sections to revisit, leaving gaps around neighbouring colours.
+![Four cumulative stages of one plant, from cobalt stems to yellow petals. Ticks show when each stroke appears in the plan.](images/flower.png)
 
-**Anticipate gaps.** For *High Mountain Ridges*, we simulated two changes together. We added 20 marks and extended existing strokes so their ends overlapped.
+In one *High Mountain Ridges* simulation, **1,149 other strokes** sit between this plant’s first sky-blue petal stroke and its first yellow one. The left 6 mm brush returns to the palette for more acrylic. To change colour it visits water and a wipe pad. What remains in the bristles when it comes back?
 
-**Extending strokes accounted for 85% of the extra brush travel** in this plan. The next test is whether those overlaps close unwanted seams on paper while keeping the leaves distinct.
+## Three decisions at the easel
 
-## One stroke, two gestures
+- **Revisit a seam.** On *Waterfall Pools*, a photograph helped locate pale areas. The original drawing supplied the paths for a selective repair. I want to preserve the sliver of paper that keeps two leaves distinct.
+- **Plan an overlap.** In a *Ridges* simulation I extended existing strokes and added 20 short marks. Would an overlap close a seam or leave a ridge of acrylic?
+- **Ease off mid-stroke.** Two simulated gestures follow the same sky path and reach the same peak. At one point they differ by 1.65 mm of nominal compression. The visible effect in dry paint is an open question.
 
-![Two simulated compression profiles follow the same path. One eases midway through the stroke before returning to the baseline. Both reach the same peak.](images/gesture.png)
+![Simulated brush compression along a single stroke. The dashed line dips below the baseline and rejoins it.](images/gesture.png)
 
-Both simulations follow the same sky stroke and reach the same peak compression. In the second, the brush eases off by 1.65 mm partway through. Could a viewer see that change of rhythm in the dried paint?
+[Look at four unlabelled paths.](images/four-strokes.png) Where would you lift?
 
-## A question for creative robotics labs
+**For creative robotics labs** · How would you detect a loss of pigment transfer while letting a painter protect a gap? I’d be interested in comparing a pair of dried marks and the signal your system used.
 
-[Look at four unlabelled paths.](images/four-strokes.png) Which way did the brush travel? What would you need to see in the paint to tell?
+[Ronen Tanchum](https://github.com/RonenTanchum) · Plotter built and engineered by Kobi Markovitch · Supported by Matr Labs, NY
 
-We’re interested in comparing how robotic painting systems sense pigment transfer, handle flexible brushes and preserve intentional gaps.
-
-**[Ronen Tanchum](https://github.com/RonenTanchum)** · Ongoing studio research
+*Selected studio studies. The application, control software and machine files remain private.*
