@@ -32,6 +32,8 @@ Both times the simulated arm reached the end of the movement. Where did the pain
 
 The outline came back exactly as I’d drawn it. Half the white line inside it was gone. In [a dry-brush experiment with Nothing](dry-brush/), I followed a gap all the way to the edge of a mark. The drawing above uses motion and opacity measured in the renderer. [Watch the opening disappear](dry-brush/margin.gif) · [Run the test](dry-brush/#reproduce-it)
 
+How much motion can I keep if that white line has to survive? [A little room to move](dry-brush/TAPER.md) follows eight versions of the same mark across 16 seeds. [Compare the pauses](dry-brush/pauses.gif).
+
 ## Where would you lift?
 
 [Download the study](https://github.com/RonenTanchum/24afteryou-research/archive/refs/heads/main.zip), unzip it and open **painter/index.html**. No installation or account needed. Choose between eight pairs of simulated brush marks. A small model learns from your choices and selects the comparisons it finds hardest. On the ninth pair it commits to an answer before you do. You can both decline to choose.

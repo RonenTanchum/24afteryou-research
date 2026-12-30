@@ -10,6 +10,8 @@ When I teach a machine to paint, I keep coming back to a line the brush never dr
 
 In [a RoboPaintBench experiment](../pigment/FIXED.md), the same two simulated movements could leave two complete arcs or just their beginnings. For [Nothing #214](https://github.com/gridaco/nothing/issues/214), I wanted to isolate something smaller. **Can I move the white inside a mark while keeping its outside edge still?**
 
+**Follow-up · [A little room to move](TAPER.md)** compares eight ways to treat an opening near the edge, including a taper that preserves 86.4% of its travel across 16 seeds. [Watch where the motion pauses](pauses.gif).
+
 ## One field, four marks
 
 ![Four native N4 tiles. The moving stripe is identical in the two displaced tiles. Only the one without padding loses parts of its top and bottom edges. A graph follows their edge alpha through two seconds.](probe.gif)

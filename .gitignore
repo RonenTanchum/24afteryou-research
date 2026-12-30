@@ -89,3 +89,15 @@
 !/dry-brush/render.py
 !/dry-brush/scene.py
 !/dry-brush/test_measure.py
+!/dry-brush/TAPER.md
+!/dry-brush/ease.gif
+!/dry-brush/pauses.gif
+!/dry-brush/rim.gif
+!/dry-brush/taper.csv
+!/dry-brush/taper.nothing
+!/dry-brush/taper.png
+!/dry-brush/taper.wgsl
+!/dry-brush/taper_plates.py
+!/dry-brush/taper_run.py
+!/dry-brush/taper_score.py
+!/dry-brush/test_taper.py

@@ -1,0 +1,258 @@
+<scene width="768" height="96" frame-rate="24">
+  <!-- free, seed 0 -->
+  <group translate-x="8" translate-y="8">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="0"/><param name="policy" value="0"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- global, seed 0 -->
+  <group translate-x="104" translate-y="8">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="0"/><param name="policy" value="1"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- outward, seed 0 -->
+  <group translate-x="200" translate-y="8">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="0"/><param name="policy" value="2"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- soft, seed 0 -->
+  <group translate-x="296" translate-y="8">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="0"/><param name="policy" value="3"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- cap, seed 0 -->
+  <group translate-x="392" translate-y="8">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="0"/><param name="policy" value="4"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- guard, seed 0 -->
+  <group translate-x="488" translate-y="8">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="0"/><param name="policy" value="5"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- inset, seed 0 -->
+  <group translate-x="584" translate-y="8">
+    <shape><rect width="84" height="5" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="17" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="4"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="0"/><param name="policy" value="6"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- glide, seed 0 -->
+  <group translate-x="680" translate-y="8">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="0"/><param name="policy" value="7"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- free, seed 214 -->
+  <group translate-x="8" translate-y="56">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="214"/><param name="policy" value="0"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- global, seed 214 -->
+  <group translate-x="104" translate-y="56">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="214"/><param name="policy" value="1"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- outward, seed 214 -->
+  <group translate-x="200" translate-y="56">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="214"/><param name="policy" value="2"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- soft, seed 214 -->
+  <group translate-x="296" translate-y="56">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="214"/><param name="policy" value="3"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- cap, seed 214 -->
+  <group translate-x="392" translate-y="56">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="214"/><param name="policy" value="4"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- guard, seed 214 -->
+  <group translate-x="488" translate-y="56">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="214"/><param name="policy" value="5"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- inset, seed 214 -->
+  <group translate-x="584" translate-y="56">
+    <shape><rect width="84" height="5" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="17" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="4"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="214"/><param name="policy" value="6"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+  <!-- glide, seed 214 -->
+  <group translate-x="680" translate-y="56">
+    <shape><rect width="84" height="3" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="-2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="19" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="2"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="84" height="12" anchor-u="0" anchor-v="0" offset-x="-2" offset-y="22"/><fill><paint><solid color="#234458FF"/></paint></fill></shape>
+    <shape><rect width="60" height="4" anchor-u="0" anchor-v="0" offset-x="10" offset-y="14"/><fill><paint><solid color="#FFD879FF"/></paint></fill></shape>
+    <filter><shader href="./taper.wgsl">
+      <param name="frame" value="0">
+        <animate attributeName="value" fill="freeze">
+          <key frame="0" value="0" ease="linear"/><key frame="48" value="48"/>
+        </animate>
+      </param>
+      <param name="seed" value="214"/><param name="policy" value="7"/>
+    </shader></filter>
+    <mask type="geometry"><shape><rect width="80" height="32" anchor-u="0" anchor-v="0" offset-x="0" offset-y="0"/></shape></mask>
+  </group>
+</scene>
