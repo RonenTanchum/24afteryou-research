@@ -1,0 +1,223 @@
+{
+  "inputs": {
+    "target.png": "9dcdfc15347fb99877c8f128f82b577e9290ba07f825434f8d061e268c59c3bf",
+    "goal.txt": "f5597a9518ddac847307a0e6e2988d02965d95a8b5f0fb854fa97d8a7c0b9d22",
+    "blank.png": "229b5af63f2421f88ec43a40d7863968b2e0c3176d1a17b3eb5c4e768b3d5c9b"
+  },
+  "sessions": {
+    "infinite": {
+      "pigment_mode": "infinite",
+      "group_seed": 107,
+      "brush_mode": "fixed",
+      "board_mode": "fixed",
+      "physics_frequency_hz": 480,
+      "eval_sha256": "228817a67b0700cbf528b150d2b9246790f0914a3b508667588ba2501a282b71",
+      "source_record_sha256": "d8aca1b7b900cd499ffe276a265b15c6ef46e01d38161acdb4fdbc114642bdec",
+      "prepared_eval_sha256": "0118fc01e8e4444944caeb6a23b43e423711f7cbafb6cac7315e742acd62e4bc",
+      "player_sha256": "a0eb94909bb6e0244a1832e18625381fec6a883684d1c15482d37e59831cef33",
+      "completions": 36,
+      "input_tokens": 1580869,
+      "cached_input_tokens": 325632,
+      "output_tokens": 17684,
+      "rounds": [
+        {
+          "episode_guid": "943412ed87e445a3a484b290f4bfdc02",
+          "action_count": 29,
+          "explicit_submission": true,
+          "terminal_status": "submitted",
+          "submission_integrity": true,
+          "simulated_time_s": 85.19167110975832,
+          "physical_sha256": "da8b56cca040f07c868148d6217bf49a2b46801e45047993ce9cd19c43838a30",
+          "saved_utc": "2026-12-29T17:42:42.8045230Z",
+          "applied_task_params_sha256": "b77005ee9e57c853021d8a8db3d58d66a9206aefd03631550c7c01b566705c5f",
+          "round": 1,
+          "waypoints_requested": 111,
+          "feedback": {
+            "motion_complete": 24,
+            "contact_protection": 3,
+            "motion_not_reached": 1,
+            "submitted_saved": 1
+          },
+          "ordered_commands_sha256": "62ac2a9c823781a119d0833707699c7cb2eeee6ca0bd286d1180e33e16ae6d3a",
+          "terminal_response_utc": "2026-12-29T17:42:41.892Z"
+        },
+        {
+          "episode_guid": "efd50479fb5c40128b5aa58b2025e889",
+          "action_count": 3,
+          "explicit_submission": true,
+          "terminal_status": "submitted",
+          "submission_integrity": true,
+          "simulated_time_s": 26.208334700204432,
+          "physical_sha256": "57d15d6ea418d33e6587182569706a6179aeac20e5235570c7ea4908bbb6b786",
+          "saved_utc": "2026-12-29T17:55:56.0443670Z",
+          "applied_task_params_sha256": "b77005ee9e57c853021d8a8db3d58d66a9206aefd03631550c7c01b566705c5f",
+          "round": 2,
+          "waypoints_requested": 32,
+          "feedback": {
+            "motion_complete": 2,
+            "submitted_saved": 1
+          },
+          "ordered_commands_sha256": "84e10b6073390fd119925fe7f4eed20e361f4fac997b491bb96635c10e2b9f37",
+          "terminal_response_utc": "2026-12-29T17:55:55.211Z"
+        },
+        {
+          "episode_guid": "b80746a6cfed4be3a602c5ac94147619",
+          "action_count": 3,
+          "explicit_submission": true,
+          "terminal_status": "submitted",
+          "submission_integrity": true,
+          "simulated_time_s": 26.208334700204432,
+          "physical_sha256": "57d15d6ea418d33e6587182569706a6179aeac20e5235570c7ea4908bbb6b786",
+          "saved_utc": "2026-12-29T18:09:13.6261680Z",
+          "applied_task_params_sha256": "b77005ee9e57c853021d8a8db3d58d66a9206aefd03631550c7c01b566705c5f",
+          "round": 3,
+          "waypoints_requested": 32,
+          "feedback": {
+            "motion_complete": 2,
+            "submitted_saved": 1
+          },
+          "ordered_commands_sha256": "84e10b6073390fd119925fe7f4eed20e361f4fac997b491bb96635c10e2b9f37",
+          "terminal_response_utc": "2026-12-29T18:09:12.727Z"
+        }
+      ]
+    },
+    "finite": {
+      "pigment_mode": "finite",
+      "group_seed": 107,
+      "brush_mode": "fixed",
+      "board_mode": "fixed",
+      "physics_frequency_hz": 480,
+      "eval_sha256": "134293f373efed8ab4b503eeb4a2698ee406f831e187c26676c884120d50e269",
+      "source_record_sha256": "ca0680514c559243ce8ac658d3eef6cb4ff5383760b92d8b1be82e6a148dabd6",
+      "prepared_eval_sha256": "6138c10ad193e2390e165e8056d730455d57883e2d78d8e21795cefb3cc1f534",
+      "player_sha256": "a0eb94909bb6e0244a1832e18625381fec6a883684d1c15482d37e59831cef33",
+      "completions": 133,
+      "input_tokens": 7095297,
+      "cached_input_tokens": 1533184,
+      "output_tokens": 104496,
+      "rounds": [
+        {
+          "episode_guid": "53083188d3504ea49d1e3e318250e27d",
+          "action_count": 96,
+          "explicit_submission": true,
+          "terminal_status": "submitted",
+          "submission_integrity": true,
+          "simulated_time_s": 685.158369067125,
+          "physical_sha256": "b9ddc51341154cba6f75287400dc2500e8149532438625478979511fb12738c8",
+          "saved_utc": "2026-12-29T21:27:56.7425790Z",
+          "applied_task_params_sha256": "c16fbfaae5fcadf9837f7c70572fa9af3e453e47e7a59e98c1a1c338e8bddc67",
+          "round": 1,
+          "waypoints_requested": 743,
+          "feedback": {
+            "motion_complete": 63,
+            "contact_protection": 19,
+            "motion_not_reached": 10,
+            "batch_duration_exceeded": 2,
+            "unreachable_waypoint": 1,
+            "submitted_saved": 1
+          },
+          "ordered_commands_sha256": "899e00c47cf1eca315738f4b1d12d7e5c142a3f10f5980278495de981cafc8ef",
+          "terminal_response_utc": "2026-12-29T21:27:56.034Z"
+        },
+        {
+          "episode_guid": "c1955390f17d4b339b5f76c1aa28a837",
+          "action_count": 16,
+          "explicit_submission": true,
+          "terminal_status": "submitted",
+          "submission_integrity": true,
+          "simulated_time_s": 231.94167876336724,
+          "physical_sha256": "b886e709813f2bee81bf3b014f9cdb26e6dd132bd7aa678c377c2fb54e4418bb",
+          "saved_utc": "2026-12-29T23:18:57.4440630Z",
+          "applied_task_params_sha256": "c16fbfaae5fcadf9837f7c70572fa9af3e453e47e7a59e98c1a1c338e8bddc67",
+          "round": 2,
+          "waypoints_requested": 187,
+          "feedback": {
+            "motion_complete": 15,
+            "submitted_saved": 1
+          },
+          "ordered_commands_sha256": "c602ec1f7fbdf9d0a4e7901c2c209a576c45a01faa9145947296dc3007c2fc33",
+          "terminal_response_utc": "2026-12-29T23:18:56.495Z"
+        },
+        {
+          "episode_guid": "74cad63628994c26adc93e6df4534973",
+          "action_count": 14,
+          "explicit_submission": true,
+          "terminal_status": "submitted",
+          "submission_integrity": true,
+          "simulated_time_s": 209.3916775872931,
+          "physical_sha256": "f6884feabd4c9b23781788f45931010e52eaa42781e6700e61f8838aada6b804",
+          "saved_utc": "2026-12-30T00:54:10.4603910Z",
+          "applied_task_params_sha256": "c16fbfaae5fcadf9837f7c70572fa9af3e453e47e7a59e98c1a1c338e8bddc67",
+          "round": 3,
+          "waypoints_requested": 156,
+          "feedback": {
+            "motion_complete": 13,
+            "submitted_saved": 1
+          },
+          "ordered_commands_sha256": "12f36c356080edbeec25670da93b5d3fe8026bc3257db5e2e4defb74e832417b",
+          "terminal_response_utc": "2026-12-30T00:54:09.471Z"
+        }
+      ]
+    }
+  },
+  "fixed_controls": {
+    "infinite": {
+      "pigment_mode": "infinite",
+      "group_seed": 107,
+      "brush_mode": "fixed",
+      "board_mode": "fixed",
+      "physics_frequency_hz": 480,
+      "eval_sha256": "ccf270be92200a3f16852e54d9a34d3d8aa0e3105f67af3dbd1faf7cf9a3a7c7",
+      "source_record_sha256": "14aa797525cf53cf8bcba638294899514370388d577078e4387e763c310a1d40",
+      "rounds": [
+        {
+          "episode_guid": "7bc6ca4f37564feb9dd565c02182ca18",
+          "action_count": 3,
+          "explicit_submission": true,
+          "terminal_status": "submitted",
+          "submission_integrity": true,
+          "simulated_time_s": 26.208334700204432,
+          "physical_sha256": "57d15d6ea418d33e6587182569706a6179aeac20e5235570c7ea4908bbb6b786",
+          "saved_utc": "2026-12-29T18:19:15.0235150Z",
+          "applied_task_params_sha256": "16f5ebc4c275f62bb777844832cfc85a329064213388a26ad6ceba2666843ee7",
+          "round": 1,
+          "waypoints_requested": 32,
+          "feedback": {
+            "motion_complete": 2,
+            "submitted_saved": 1
+          },
+          "ordered_commands_sha256": "84e10b6073390fd119925fe7f4eed20e361f4fac997b491bb96635c10e2b9f37"
+        }
+      ]
+    },
+    "finite": {
+      "pigment_mode": "finite",
+      "group_seed": 107,
+      "brush_mode": "fixed",
+      "board_mode": "fixed",
+      "physics_frequency_hz": 480,
+      "eval_sha256": "f2bc2ad5341b61ada6e00dfce1b4252ec5c1d2e043d842ab82edbd9b58111c5a",
+      "source_record_sha256": "713feef8274877deae3aa147f116df825d7e2aa1e7cf27bfa75a0dad2a6b0dbe",
+      "rounds": [
+        {
+          "episode_guid": "6a3666a5c23f48ab97dcd7651efc987e",
+          "action_count": 3,
+          "explicit_submission": true,
+          "terminal_status": "submitted",
+          "submission_integrity": true,
+          "simulated_time_s": 26.208334700204432,
+          "physical_sha256": "90fd2f21c0c7ed5ef9ebebf94cbc61520462d939494ef5da12648fc99214b2ff",
+          "saved_utc": "2026-12-29T18:28:56.9055660Z",
+          "applied_task_params_sha256": "c03385f83fa42208d38c357073af738d7dcfce11fb4b5ed78e90a1d54db29003",
+          "round": 1,
+          "waypoints_requested": 32,
+          "feedback": {
+            "motion_complete": 2,
+            "submitted_saved": 1
+          },
+          "ordered_commands_sha256": "84e10b6073390fd119925fe7f4eed20e361f4fac997b491bb96635c10e2b9f37"
+        }
+      ]
+    }
+  }
+}

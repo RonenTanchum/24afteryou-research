@@ -24,7 +24,7 @@ I can teach a plotter to go back and fill a gap. **How do I teach it which gaps 
 | --- | --- |
 | ![Two complete arcs in a simulated painting.](pigment/fixed-infinite.png) | ![Two short black marks fade into the sheet.](pigment/fixed-finite.png) |
 
-Both times the simulated arm reached the end of the movement. Where did the paint stop? [Read the fixed-command experiment](pigment/FIXED.md) · [Follow the RoboPaintBench pilot](pigment/)
+Both times the simulated arm reached the end of the movement. Where did the paint stop? When I let the agent choose its own movements, it built both arcs in finite mode from a series of short marks. [See all six paintings and the two controls](pigment/) · [Read the fixed-command experiment](pigment/FIXED.md)
 
 ## Where would you lift?
 
