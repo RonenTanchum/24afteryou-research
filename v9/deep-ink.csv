@@ -1,0 +1,4 @@
+case,ink_paths,peak_median_mm,peaks_at_7_rounded,peaks_gt_5_35,total_length_m,increased_vs_single,unchanged,decreased
+single,3331,5.29,0,0,104.8471,,,
+pressure,3331,6.23,1254,3108,104.8471,3236,95,0
+mixed,3470,6.1,1168,3247,108.4478,,,

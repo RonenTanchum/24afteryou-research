@@ -18,6 +18,14 @@ On screen I know where a line ends. On the way up from the surface, a few hairs 
 
 I can teach a plotter to go back and fill a gap. **How do I teach it which gaps to keep?**
 
+## Where the sky turns · V9
+
+![The mountain’s slope carries into the sky through 139 new turning strokes.](v9/turn.gif)
+
+How far into the sky should a brush remember the mountain? In this simulation, 139 new turns reach no new cells in the measured sky window. They change how often the brush comes back.
+
+[Explore nine interactive views and three animations](v9/) · [Watch the repeated visits](v9/visits.gif) · [Compare paint supply](v9/loads.gif)
+
 ## What stays white?
 
 | Two movements with infinite pigment | The same movements with finite pigment |

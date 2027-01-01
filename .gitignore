@@ -101,3 +101,16 @@
 !/dry-brush/taper_run.py
 !/dry-brush/taper_score.py
 !/dry-brush/test_taper.py
+!/v9/
+/v9/*
+!/v9/README.md
+!/v9/check.py
+!/v9/deep-ink.csv
+!/v9/directions.csv
+!/v9/index.html
+!/v9/loads.gif
+!/v9/overlap.csv
+!/v9/thresholds.csv
+!/v9/turn.gif
+!/v9/versions.csv
+!/v9/visits.gif
