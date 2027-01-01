@@ -1,0 +1,9 @@
+policy,test,threshold,passing,cases,white_min,seam_avg_worst,seam_min,contiguous_min
+Narrow at the gap,primary,0.1,80,80,100.0,99.7568,80.7692,72.2222
+Narrow at the gap,primary,0.25,80,80,100.0,99.8416,86.4865,86.4865
+Narrow at the gap,wider,0.1,92,128,100.0,98.6763,46.1538,23.0769
+Narrow at the gap,wider,0.25,104,128,100.0,99.0384,53.8462,26.9231
+Narrow in advance,primary,0.1,80,80,100.0,100.0,100.0,100.0
+Narrow in advance,primary,0.25,80,80,100.0,100.0,100.0,100.0
+Narrow in advance,wider,0.1,128,128,100.0,99.6436,79.5918,79.5918
+Narrow in advance,wider,0.25,128,128,100.0,99.7511,87.7551,86.7347

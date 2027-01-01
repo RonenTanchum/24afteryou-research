@@ -8,6 +8,8 @@ I can give the plotter the outline of a mountain. The harder instruction is wher
 
 *The 139 new strokes appear in relative drawing order. The surroundings are held still. Colour, line weight and timing are illustrative. Support strokes are hidden.*
 
+**Next experiment** · [Teaching the brush to anticipate a gap](anticipation/). I followed a light streak through a second pass and tried changing the width of the mark before the brush reached it.
+
 ## Try it before reading the numbers
 
 [Download the offline viewer](https://github.com/RonenTanchum/24afteryou-research/raw/refs/heads/main/v9/index.html) · [Get a ZIP of the research repo](https://github.com/RonenTanchum/24afteryou-research/archive/refs/heads/main.zip) · [Read the essay](https://ronentanchum.substack.com/p/the-white-between-two-leaves)

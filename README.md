@@ -18,6 +18,12 @@ On screen I know where a line ends. On the way up from the surface, a few hairs 
 
 I can teach a plotter to go back and fill a gap. **How do I teach it which gaps to keep?**
 
+## Teaching the brush to anticipate a gap
+
+![One light streak keeps 77 or 89 of its 98 pixels depending on when the simulated mark starts to narrow.](v9/anticipation/streak.gif)
+
+My fingers begin to gather before I reach the white. When should the brush begin? [Replay one streak, compare six gestures and try the offline simulator](v9/anticipation/).
+
 ## Where the sky turns · V9
 
 ![The mountain’s slope carries into the sky through 139 new turning strokes.](v9/turn.gif)

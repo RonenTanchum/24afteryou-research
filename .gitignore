@@ -114,3 +114,13 @@
 !/v9/turn.gif
 !/v9/versions.csv
 !/v9/visits.gif
+!/v9/anticipation/
+/v9/anticipation/*
+!/v9/anticipation/README.md
+!/v9/anticipation/check.py
+!/v9/anticipation/comparison.png
+!/v9/anticipation/index.html
+!/v9/anticipation/response.csv
+!/v9/anticipation/scenarios.csv
+!/v9/anticipation/streak.gif
+!/v9/anticipation/turns.gif
