@@ -22,7 +22,7 @@ I can teach a plotter to go back and fill a gap. **How do I teach it which gaps 
 
 ![The pale openings in one drawing rearrange into three groups according to their source and recurrence.](v9/which-whites/alphabet.gif)
 
-I asked the brush to protect every opening. The sky nearly disappeared. [Watch the four animations and test the effects of width, pigment and drying](v9/which-whites/).
+I asked the brush to protect every opening. The sky nearly disappeared. [Read the new Substack essay](https://ronentanchum.substack.com/p/i-taught-a-machine-to-leave-the-white) · [Watch the four animations and test the effects of width, pigment and drying](v9/which-whites/).
 
 ## Teaching the brush to anticipate a gap
 

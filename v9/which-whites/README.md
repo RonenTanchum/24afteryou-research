@@ -6,7 +6,7 @@ The brush kept every little opening I asked it to keep. Most of the sky disappea
 
 ![The simulated ivory marks almost disappear at left. Selective protection restores some at right.](sky.gif)
 
-[Download the offline comparison](https://github.com/RonenTanchum/24afteryou-research/raw/refs/heads/main/v9/which-whites/index.html) · [72 results](responses.csv) · [Group evidence](groups.csv) · [Earlier timing study](../anticipation/)
+[Read the new Substack essay](https://ronentanchum.substack.com/p/i-taught-a-machine-to-leave-the-white) · [Download the offline comparison](https://github.com/RonenTanchum/24afteryou-research/raw/refs/heads/main/v9/which-whites/index.html) · [72 results](responses.csv) · [Group evidence](groups.csv) · [Earlier timing study](../anticipation/)
 
 Open the downloaded HTML in a browser. Start with **Shifted**, **30** minutes and **Standard fade**. Change just the pigment to **One fill**. How much light is the result of an empty brush?
 
