@@ -124,3 +124,15 @@
 !/v9/anticipation/scenarios.csv
 !/v9/anticipation/streak.gif
 !/v9/anticipation/turns.gif
+!/v9/which-whites/
+/v9/which-whites/*
+!/v9/which-whites/README.md
+!/v9/which-whites/alphabet.gif
+!/v9/which-whites/check.py
+!/v9/which-whites/groups.csv
+!/v9/which-whites/index.html
+!/v9/which-whites/movement.png
+!/v9/which-whites/responses.csv
+!/v9/which-whites/rings.gif
+!/v9/which-whites/sky.gif
+!/v9/which-whites/width.gif

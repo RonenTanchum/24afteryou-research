@@ -18,6 +18,12 @@ On screen I know where a line ends. On the way up from the surface, a few hairs 
 
 I can teach a plotter to go back and fill a gap. **How do I teach it which gaps to keep?**
 
+## Which whites belong?
+
+![The pale openings in one drawing rearrange into three groups according to their source and recurrence.](v9/which-whites/alphabet.gif)
+
+I asked the brush to protect every opening. The sky nearly disappeared. [Watch the four animations and test the effects of width, pigment and drying](v9/which-whites/).
+
 ## Teaching the brush to anticipate a gap
 
 ![One light streak keeps 77 or 89 of its 98 pixels depending on when the simulated mark starts to narrow.](v9/anticipation/streak.gif)

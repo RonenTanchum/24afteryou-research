@@ -1,0 +1,73 @@
+treatment,placement,half_life_min,pigment,length_pct,movement_pct,light_pixels,covered,protected_pixels,protected_covered
+Protect all,centred,0,archive,86.22839,73.61061,31067,0,20469,0
+Protect all,centred,0,half,86.22839,47.00304,31067,0,20469,0
+Protect all,centred,0,one_fill,86.22839,37.35122,31067,0,20469,0
+Protect all,centred,2,archive,86.22839,73.61061,31067,0,20469,0
+Protect all,centred,2,half,86.22839,47.00304,31067,0,20469,0
+Protect all,centred,2,one_fill,86.22839,37.35122,31067,0,20469,0
+Protect all,centred,10,archive,86.22839,73.61061,31067,0,20469,0
+Protect all,centred,10,half,86.22839,47.00304,31067,0,20469,0
+Protect all,centred,10,one_fill,86.22839,37.35122,31067,0,20469,0
+Protect all,centred,30,archive,86.22839,73.61061,31067,0,20469,0
+Protect all,centred,30,half,86.22839,47.00304,31067,0,20469,0
+Protect all,centred,30,one_fill,86.22839,37.35122,31067,0,20469,0
+Protect all,shifted,0,archive,86.22839,73.61061,31067,0,20469,0
+Protect all,shifted,0,half,86.22839,47.00304,31067,0,20469,0
+Protect all,shifted,0,one_fill,86.22839,37.35122,31067,0,20469,0
+Protect all,shifted,2,archive,86.22839,73.61061,31067,0,20469,0
+Protect all,shifted,2,half,86.22839,47.00304,31067,0,20469,0
+Protect all,shifted,2,one_fill,86.22839,37.35122,31067,0,20469,0
+Protect all,shifted,10,archive,86.22839,73.61061,31067,0,20469,0
+Protect all,shifted,10,half,86.22839,47.00304,31067,0,20469,0
+Protect all,shifted,10,one_fill,86.22839,37.35122,31067,0,20469,0
+Protect all,shifted,30,archive,86.22839,73.61061,31067,0,20469,0
+Protect all,shifted,30,half,86.22839,47.00304,31067,0,20469,0
+Protect all,shifted,30,one_fill,86.22839,37.35122,31067,0,20469,0
+Selective,centred,0,archive,94.73547,89.67757,31067,12560,20469,0
+Selective,centred,0,half,94.73547,56.85648,31067,8164,20469,0
+Selective,centred,0,one_fill,94.73547,43.75485,31067,3093,20469,0
+Selective,centred,2,archive,94.73547,89.67757,31067,14148,20469,0
+Selective,centred,2,half,94.73547,56.85648,31067,9847,20469,0
+Selective,centred,2,one_fill,94.73547,43.75485,31067,3493,20469,0
+Selective,centred,10,archive,94.73547,89.67757,31067,14581,20469,0
+Selective,centred,10,half,94.73547,56.85648,31067,10498,20469,0
+Selective,centred,10,one_fill,94.73547,43.75485,31067,3588,20469,0
+Selective,centred,30,archive,94.73547,89.67757,31067,14769,20469,0
+Selective,centred,30,half,94.73547,56.85648,31067,10709,20469,0
+Selective,centred,30,one_fill,94.73547,43.75485,31067,3639,20469,0
+Selective,shifted,0,archive,94.73547,89.67757,31067,17758,20469,0
+Selective,shifted,0,half,94.73547,56.85648,31067,12781,20469,0
+Selective,shifted,0,one_fill,94.73547,43.75485,31067,6032,20469,0
+Selective,shifted,2,archive,94.73547,89.67757,31067,19022,20469,0
+Selective,shifted,2,half,94.73547,56.85648,31067,14394,20469,0
+Selective,shifted,2,one_fill,94.73547,43.75485,31067,6582,20469,0
+Selective,shifted,10,archive,94.73547,89.67757,31067,19440,20469,0
+Selective,shifted,10,half,94.73547,56.85648,31067,15022,20469,0
+Selective,shifted,10,one_fill,94.73547,43.75485,31067,6672,20469,0
+Selective,shifted,30,archive,94.73547,89.67757,31067,19591,20469,0
+Selective,shifted,30,half,94.73547,56.85648,31067,15290,20469,0
+Selective,shifted,30,one_fill,94.73547,43.75485,31067,6714,20469,0
+Feathered,centred,0,archive,94.73547,80.29219,31067,107,20469,0
+Feathered,centred,0,half,94.73547,51.00647,31067,28,20469,0
+Feathered,centred,0,one_fill,94.73547,39.47976,31067,12,20469,0
+Feathered,centred,2,archive,94.73547,80.29219,31067,525,20469,0
+Feathered,centred,2,half,94.73547,51.00647,31067,240,20469,0
+Feathered,centred,2,one_fill,94.73547,39.47976,31067,42,20469,0
+Feathered,centred,10,archive,94.73547,80.29219,31067,850,20469,0
+Feathered,centred,10,half,94.73547,51.00647,31067,435,20469,0
+Feathered,centred,10,one_fill,94.73547,39.47976,31067,91,20469,0
+Feathered,centred,30,archive,94.73547,80.29219,31067,988,20469,0
+Feathered,centred,30,half,94.73547,51.00647,31067,527,20469,0
+Feathered,centred,30,one_fill,94.73547,39.47976,31067,112,20469,0
+Feathered,shifted,0,archive,94.73547,80.29219,31067,2506,20469,0
+Feathered,shifted,0,half,94.73547,51.00647,31067,1506,20469,0
+Feathered,shifted,0,one_fill,94.73547,39.47976,31067,365,20469,0
+Feathered,shifted,2,archive,94.73547,80.29219,31067,4232,20469,0
+Feathered,shifted,2,half,94.73547,51.00647,31067,2641,20469,0
+Feathered,shifted,2,one_fill,94.73547,39.47976,31067,717,20469,0
+Feathered,shifted,10,archive,94.73547,80.29219,31067,4928,20469,0
+Feathered,shifted,10,half,94.73547,51.00647,31067,3133,20469,0
+Feathered,shifted,10,one_fill,94.73547,39.47976,31067,846,20469,0
+Feathered,shifted,30,archive,94.73547,80.29219,31067,5201,20469,0
+Feathered,shifted,30,half,94.73547,51.00647,31067,3351,20469,0
+Feathered,shifted,30,one_fill,94.73547,39.47976,31067,896,20469,0
